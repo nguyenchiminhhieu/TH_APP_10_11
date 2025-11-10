@@ -3,5 +3,16 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
+  },
+  "react-native": {
+    "android": {
+      "sdkPath": "C:\\Users\\ADMIN\\AppData\\Local\\Android\\Sdk",
+      "adbPath": "C:\\Users\\ADMIN\\Downloads\\platform-tools-latest-windows\\platform-tools\\adb.exe"
+    }
+  },
+  "terminal.integrated.env.windows": {
+    "ANDROID_HOME": "C:\\Users\\ADMIN\\AppData\\Local\\Android\\Sdk",
+    "ANDROID_SDK_ROOT": "C:\\Users\\ADMIN\\AppData\\Local\\Android\\Sdk",
+    "PATH": "${env:PATH};C:\\Users\\ADMIN\\AppData\\Local\\Android\\Sdk\\emulator;C:\\Users\\ADMIN\\AppData\\Local\\Android\\Sdk\\platform-tools;C:\\Users\\ADMIN\\Downloads\\platform-tools-latest-windows\\platform-tools"
   }
 }
