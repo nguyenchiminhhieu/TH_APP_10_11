@@ -167,7 +167,7 @@ export default function WeatherScreen() {
 
   return (
     <ThemedView style={styles.container}>
-      <ThemedText style={styles.title}>🌤️ Dự Báo Thời Tiết</ThemedText>
+      <ThemedText style={styles.title}> Dự Báo Thời Tiết</ThemedText>
       
       {/* Search Section */}
       <View style={styles.searchContainer}>
@@ -211,7 +211,7 @@ export default function WeatherScreen() {
           <View style={styles.exampleContainer}>
             <ThemedText style={styles.exampleTitle}>Ví dụ:</ThemedText>
             <ThemedText style={styles.exampleText}>
-              Ho Chi Minh, Hanoi, Da Nang, Can Tho, Hue
+              Ho Chi Minh, Hanoi, etc.....
             </ThemedText>
           </View>
         </View>
